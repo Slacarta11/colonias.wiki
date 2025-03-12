@@ -40,36 +40,33 @@ SQLite3 (base de datos)
 5.1 Clonar el Repositorio
 Primero, clona el repositorio en tu máquina local:
 
-bash
-Copiar
+
 git clone https://github.com/tu-usuario/colonias.git
 cd colonias
+
 5.2 Instalar Dependencias
 Una vez dentro del proyecto, instala las dependencias necesarias:
 
-bash
-Copiar
 npm install
+
 5.3 Configurar la Base de Datos
 La base de datos es una instancia de SQLite que se crea automáticamente cuando inicias el servidor. No es necesario configurar nada manualmente, ya que el archivo colonias.db se crea al iniciar la aplicación.
 
 5.4 Ejecutar el Proyecto
 Para ejecutar el proyecto, utiliza el siguiente comando:
 
-bash
-Copiar
 npm start
+
 Esto iniciará el servidor en el puerto 8081.
 
-5.5 Acceder a la Aplicación
+5.5 Acceder a la Aplicació
+
 Una vez que el servidor esté en funcionamiento, podrás acceder a la aplicación web desde tu navegador utilizando la siguiente URL:
 
-arduino
-Copiar
 http://localhost:8081
+
 6. Estructura de Archivos
-plaintext
-Copiar
+
 .
 ├── backend/
 │   ├── app.js            # Archivo principal del servidor
@@ -88,6 +85,7 @@ Copiar
 La API RESTful del backend permite realizar operaciones CRUD en las colonias y comentarios.
 
 7.1 Endpoints de Colonias
+
 GET /colonias: Obtiene todas las colonias registradas.
 GET /colonias/:coloniaID: Obtiene los detalles de una colonia específica.
 POST /colonias: Agrega una nueva colonia.
@@ -95,11 +93,14 @@ PUT /colonias/:coloniaID: Modifica una colonia existente.
 DELETE /colonias/:coloniaID: Elimina una colonia.
 
 7.2 Endpoints de Comentarios
+
 GET /COMENTARIOS/:coloniaID: Obtiene todos los comentarios de una colonia específica.
 POST /COMENTARIOS/:coloniaID: Agrega un nuevo comentario a una colonia.
 PUT /COMENTARIOS/:comentarioID: Modifica un comentario existente.
 DELETE /COMENTARIOS/:comentarioID: Elimina un comentario.
+
 8. Contribuir
+
 Las contribuciones son bienvenidas. Si deseas contribuir al proyecto, sigue estos pasos:
 
 Haz un fork del repositorio.
