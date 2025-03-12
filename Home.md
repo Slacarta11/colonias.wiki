@@ -68,27 +68,27 @@ http://localhost:8081
 6. Estructura de Archivos
 
 .
-├── backend/
-│   ├── app.js            # Archivo principal del servidor
+backend/
+app.js            # Archivo principal del servidor
 
-│   ├── colonias.db       # Base de datos SQLite
+colonias.db       # Base de datos SQLite
 
-│   └── comentarios.js    # Lógica para manejar los comentarios
+comentarios.js    # Lógica para manejar los comentarios
 
-├── frontend/
-│   ├── index.html        # Página principal (listado de colonias)
+frontend/
+index.html        # Página principal (listado de colonias)
 
-│   ├── registro.html     # Página para agregar una nueva colonia
+registro.html     # Página para agregar una nueva colonia
 
-│   ├── comentarios.html  # Página para agregar/modificar comentarios
+comentarios.html  # Página para agregar/modificar comentarios
 
-│   ├── modificar.html    # Página para modificar una colonia existente
+modificar.html    # Página para modificar una colonia existente
 
-│   └── estilo.css        # Estilos generales para la aplicación
+estilo.css        # Estilos generales para la aplicación
 
-├── package.json          # Archivo de configuración de npm
+package.json          # Archivo de configuración de npm
 
-└── README.md             # Este archivo
+README.md             # Este archivo
 
 
 7. Uso de la API
@@ -97,16 +97,23 @@ La API RESTful del backend permite realizar operaciones CRUD en las colonias y c
 7.1 Endpoints de Colonias
 
 GET /colonias: Obtiene todas las colonias registradas.
+
 GET /colonias/:coloniaID: Obtiene los detalles de una colonia específica.
 POST /colonias: Agrega una nueva colonia.
+
+
 PUT /colonias/:coloniaID: Modifica una colonia existente.
+
 DELETE /colonias/:coloniaID: Elimina una colonia.
 
 7.2 Endpoints de Comentarios
 
 GET /COMENTARIOS/:coloniaID: Obtiene todos los comentarios de una colonia específica.
+
 POST /COMENTARIOS/:coloniaID: Agrega un nuevo comentario a una colonia.
+
 PUT /COMENTARIOS/:comentarioID: Modifica un comentario existente.
+
 DELETE /COMENTARIOS/:comentarioID: Elimina un comentario.
 
 8. Contribuir
