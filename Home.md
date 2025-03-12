@@ -70,16 +70,26 @@ http://localhost:8081
 .
 ├── backend/
 │   ├── app.js            # Archivo principal del servidor
+
 │   ├── colonias.db       # Base de datos SQLite
+
 │   └── comentarios.js    # Lógica para manejar los comentarios
+
 ├── frontend/
 │   ├── index.html        # Página principal (listado de colonias)
+
 │   ├── registro.html     # Página para agregar una nueva colonia
+
 │   ├── comentarios.html  # Página para agregar/modificar comentarios
+
 │   ├── modificar.html    # Página para modificar una colonia existente
+
 │   └── estilo.css        # Estilos generales para la aplicación
+
 ├── package.json          # Archivo de configuración de npm
+
 └── README.md             # Este archivo
+
 
 7. Uso de la API
 La API RESTful del backend permite realizar operaciones CRUD en las colonias y comentarios.
